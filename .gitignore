@@ -1,0 +1,11 @@
+# deps
+node_modules/
+.env
+
+# build
+dist/
+
+bun.lockb
+
+# database
+users.db
