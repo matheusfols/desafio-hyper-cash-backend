@@ -6,6 +6,7 @@ node_modules/
 dist/
 
 bun.lockb
+bun.lock
 
 # database
 users.db
